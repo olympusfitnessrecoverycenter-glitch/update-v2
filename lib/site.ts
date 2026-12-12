@@ -16,8 +16,8 @@ export function whatsappLink(message = "Hi Olympus, I'd like to know more about 
 // Current session offer. Change the numbers here and every page updates.
 export const offer = {
   label: "December launch offer",
-  session: "25-minute session",
-  detail: "20 min sauna + 5 min guided cold plunge",
+  session: "20-minute session",
+  detail: "15 min sauna + 5 min guided cold plunge",
   regular: 999,
   member: 799,
   firstVisit: 699,
